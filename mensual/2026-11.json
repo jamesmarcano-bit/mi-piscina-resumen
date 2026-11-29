@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "actualizado": "2026-11-28T20:46:07.843194+00:00",
+  "actualizado": "2026-11-29T21:10:09.124483+00:00",
   "dias": {
     "2026-10-31": {
       "unidades": 3,
@@ -626,17 +626,32 @@
       }
     },
     "2026-11-28": {
-      "unidades": 8,
-      "ingreso_bruto": 50400.0,
-      "comision_total": 9576.0,
-      "envio_total": 6395.2,
+      "unidades": 11,
+      "ingreso_bruto": 69300.0,
+      "comision_total": 13167.0,
+      "envio_total": 8793.4,
       "productos": {
         "0039KTCMM": {
           "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
-          "unidades": 8,
-          "ingreso_bruto": 50400.0,
-          "comision_total": 9576.0,
-          "envio_total": 6395.2
+          "unidades": 11,
+          "ingreso_bruto": 69300.0,
+          "comision_total": 13167.0,
+          "envio_total": 8793.4
+        }
+      }
+    },
+    "2026-11-29": {
+      "unidades": 17,
+      "ingreso_bruto": 107100.0,
+      "comision_total": 20349.0,
+      "envio_total": 13589.8,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 17,
+          "ingreso_bruto": 107100.0,
+          "comision_total": 20349.0,
+          "envio_total": 13589.8
         }
       }
     }
