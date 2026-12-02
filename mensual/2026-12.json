@@ -1,5 +1,28 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-01T03:35:29.974174+00:00",
-  "dias": {}
+  "actualizado": "2026-12-02T11:36:30.034177+00:00",
+  "dias": {
+    "2026-12-01": {
+      "unidades": 8,
+      "ingreso_bruto": 73998.0,
+      "comision_total": 13838.0,
+      "envio_total": 11685.4,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Para Piscinas Deja Tu Piscina Cristalina",
+          "unidades": 7,
+          "ingreso_bruto": 62930.0,
+          "comision_total": 11956.0,
+          "envio_total": 10685.8
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
+          "unidades": 1,
+          "ingreso_bruto": 11068.0,
+          "comision_total": 1882.0,
+          "envio_total": 999.6
+        }
+      }
+    }
+  }
 }
