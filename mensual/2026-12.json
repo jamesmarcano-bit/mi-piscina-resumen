@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-05T21:09:16.014431+00:00",
+  "actualizado": "2026-12-06T21:05:56.438806+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -70,17 +70,39 @@
       }
     },
     "2026-12-05": {
-      "unidades": 14,
-      "ingreso_bruto": 83790.0,
-      "comision_total": 15918.0,
-      "envio_total": 15181.6,
+      "unidades": 16,
+      "ingreso_bruto": 95760.0,
+      "comision_total": 18192.0,
+      "envio_total": 16780.4,
       "productos": {
         "0039KTCMM": {
           "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
-          "unidades": 14,
-          "ingreso_bruto": 83790.0,
-          "comision_total": 15918.0,
-          "envio_total": 15181.6
+          "unidades": 16,
+          "ingreso_bruto": 95760.0,
+          "comision_total": 18192.0,
+          "envio_total": 16780.4
+        }
+      }
+    },
+    "2026-12-06": {
+      "unidades": 2,
+      "ingreso_bruto": 13975.0,
+      "comision_total": 2495.0,
+      "envio_total": 8088.8,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 1,
+          "ingreso_bruto": 5985.0,
+          "comision_total": 1137.0,
+          "envio_total": 7289.4
+        },
+        "MLC1953728953": {
+          "titulo_ejemplo": "Hub 7 En 1 Adaptador Usb C Puertos Usb3.0/pd/usb-c Mac Pc",
+          "unidades": 1,
+          "ingreso_bruto": 7990.0,
+          "comision_total": 1358.0,
+          "envio_total": 799.4
         }
       }
     }
