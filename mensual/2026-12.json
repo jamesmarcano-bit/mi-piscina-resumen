@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-06T21:05:56.438806+00:00",
+  "actualizado": "2026-12-08T02:48:22.006336+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -103,6 +103,21 @@
           "ingreso_bruto": 7990.0,
           "comision_total": 1358.0,
           "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-07": {
+      "unidades": 25,
+      "ingreso_bruto": 154175.0,
+      "comision_total": 29290.0,
+      "envio_total": 22730.0,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 25,
+          "ingreso_bruto": 154175.0,
+          "comision_total": 29290.0,
+          "envio_total": 22730.0
         }
       }
     }
