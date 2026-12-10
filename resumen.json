@@ -1,21 +1,21 @@
 {
-  "actualizado": "2026-12-08T23:55:39.849329+00:00",
+  "actualizado": "2026-12-10T03:57:14.790382+00:00",
   "productos": {
     "0039KTCMM": {
       "titulo_ejemplo": "Clarificante Para Piscinas Deja Tu Piscina Cristalina",
-      "unidades_mtd": 138,
-      "ordenes_mtd": 67,
-      "precio_promedio": 6650.1,
+      "unidades_mtd": 304,
+      "ordenes_mtd": 137,
+      "precio_promedio": 6277.8,
       "comision_pct_promedio": 19.0,
-      "envio_promedio_por_unidad": 1230.4
+      "envio_promedio_por_unidad": 1176.7
     },
     "8IN1": {
       "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
-      "unidades_mtd": 2,
-      "ordenes_mtd": 2,
-      "precio_promedio": 11068.0,
+      "unidades_mtd": 3,
+      "ordenes_mtd": 3,
+      "precio_promedio": 9878.3,
       "comision_pct_promedio": 17.0,
-      "envio_promedio_por_unidad": 3244.6
+      "envio_promedio_por_unidad": 2429.5
     },
     "MLC1953728953": {
       "titulo_ejemplo": "Hub 7 En 1 Adaptador Usb C Puertos Usb3.0/pd/usb-c Mac Pc",
