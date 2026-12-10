@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-08T23:55:41.264224+00:00",
+  "actualizado": "2026-12-10T03:57:16.115676+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -122,10 +122,10 @@
       }
     },
     "2026-12-08": {
-      "unidades": 58,
-      "ingreso_bruto": 354273.0,
-      "comision_total": 67083.0,
-      "envio_total": 81510.4,
+      "unidades": 99,
+      "ingreso_bruto": 599913.0,
+      "comision_total": 113748.0,
+      "envio_total": 122765.8,
       "productos": {
         "8IN1": {
           "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
@@ -136,10 +136,32 @@
         },
         "0039KTCMM": {
           "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
-          "unidades": 57,
-          "ingreso_bruto": 343205.0,
-          "comision_total": 65201.0,
-          "envio_total": 76020.8
+          "unidades": 98,
+          "ingreso_bruto": 588845.0,
+          "comision_total": 111866.0,
+          "envio_total": 117276.2
+        }
+      }
+    },
+    "2026-12-09": {
+      "unidades": 126,
+      "ingreso_bruto": 752588.0,
+      "comision_total": 142811.0,
+      "envio_total": 147467.4,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 125,
+          "ingreso_bruto": 745089.0,
+          "comision_total": 141536.0,
+          "envio_total": 146668.0
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
+          "unidades": 1,
+          "ingreso_bruto": 7499.0,
+          "comision_total": 1275.0,
+          "envio_total": 799.4
         }
       }
     }
