@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-10T03:57:16.115676+00:00",
+  "actualizado": "2026-12-11T06:25:49.762029+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -162,6 +162,28 @@
           "ingreso_bruto": 7499.0,
           "comision_total": 1275.0,
           "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-10": {
+      "unidades": 87,
+      "ingreso_bruto": 522131.0,
+      "comision_total": 98733.0,
+      "envio_total": 107620.8,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 84,
+          "ingreso_bruto": 499634.0,
+          "comision_total": 94908.0,
+          "envio_total": 105222.6
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
+          "unidades": 3,
+          "ingreso_bruto": 22497.0,
+          "comision_total": 3825.0,
+          "envio_total": 2398.2
         }
       }
     }
