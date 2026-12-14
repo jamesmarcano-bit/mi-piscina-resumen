@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-13T05:04:59.700838+00:00",
+  "actualizado": "2026-12-14T04:09:15.590060+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -242,6 +242,35 @@
           "ingreso_bruto": 15990.0,
           "comision_total": 2878.0,
           "envio_total": 1099.7
+        },
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 1,
+          "ingreso_bruto": 6990.0,
+          "comision_total": 1328.0,
+          "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-13": {
+      "unidades": 89,
+      "ingreso_bruto": 534760.0,
+      "comision_total": 101132.0,
+      "envio_total": 105909.6,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 85,
+          "ingreso_bruto": 505273.0,
+          "comision_total": 95979.0,
+          "envio_total": 102712.0
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
+          "unidades": 3,
+          "ingreso_bruto": 22497.0,
+          "comision_total": 3825.0,
+          "envio_total": 2398.2
         },
         "MLC2235492780": {
           "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
