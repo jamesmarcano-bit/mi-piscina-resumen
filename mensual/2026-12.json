@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-14T04:09:15.590060+00:00",
+  "actualizado": "2026-12-15T10:35:26.978040+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -217,10 +217,10 @@
       }
     },
     "2026-12-12": {
-      "unidades": 69,
-      "ingreso_bruto": 423917.0,
-      "comision_total": 80067.0,
-      "envio_total": 81398.9,
+      "unidades": 68,
+      "ingreso_bruto": 417984.0,
+      "comision_total": 78940.0,
+      "envio_total": 80599.5,
       "productos": {
         "8IN1": {
           "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
@@ -231,10 +231,10 @@
         },
         "0039KTCMM": {
           "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
-          "unidades": 65,
-          "ingreso_bruto": 385939.0,
-          "comision_total": 73311.0,
-          "envio_total": 77901.0
+          "unidades": 64,
+          "ingreso_bruto": 380006.0,
+          "comision_total": 72184.0,
+          "envio_total": 77101.6
         },
         "MLC2016102485": {
           "titulo_ejemplo": "Estante Organizador Bajo Lavaplatos Ajustable Blanco",
@@ -278,6 +278,50 @@
           "ingreso_bruto": 6990.0,
           "comision_total": 1328.0,
           "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-14": {
+      "unidades": 13,
+      "ingreso_bruto": 81866.0,
+      "comision_total": 15402.0,
+      "envio_total": 15882.2,
+      "productos": {
+        "0039KTCMM": {
+          "titulo_ejemplo": "Clarificante Pool Gel Ctx-39 Manual Para Los Tamaños De Piscinas",
+          "unidades": 9,
+          "ingreso_bruto": 53397.0,
+          "comision_total": 10143.0,
+          "envio_total": 7194.6
+        },
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 3,
+          "ingreso_bruto": 20970.0,
+          "comision_total": 3984.0,
+          "envio_total": 7888.2
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub Usb 3.0 8 En 1 Derocha Plateado Adaptador Múltiple Plateado",
+          "unidades": 1,
+          "ingreso_bruto": 7499.0,
+          "comision_total": 1275.0,
+          "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-15": {
+      "unidades": 4,
+      "ingreso_bruto": 27960.0,
+      "comision_total": 5312.0,
+      "envio_total": 3197.6,
+      "productos": {
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 4,
+          "ingreso_bruto": 27960.0,
+          "comision_total": 5312.0,
+          "envio_total": 3197.6
         }
       }
     }
