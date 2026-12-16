@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T10:35:25.841290+00:00",
+  "actualizado": "2026-12-16T06:21:05.912386+00:00",
   "productos": {
     "0039KTCMM": {
       "titulo_ejemplo": "Clarificante Para Piscinas Deja Tu Piscina Cristalina",
@@ -11,11 +11,11 @@
     },
     "8IN1": {
       "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
-      "unidades_mtd": 13,
-      "ordenes_mtd": 12,
-      "precio_promedio": 8048.1,
+      "unidades_mtd": 14,
+      "ordenes_mtd": 13,
+      "precio_promedio": 7992.2,
       "comision_pct_promedio": 17.0,
-      "envio_promedio_por_unidad": 1505.6
+      "envio_promedio_por_unidad": 1455.1
     },
     "MLC1953728953": {
       "titulo_ejemplo": "Hub 7 En 1 Adaptador Usb C Puertos Usb3.0/pd/usb-c Mac Pc",
@@ -43,11 +43,11 @@
     },
     "MLC2235492780": {
       "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
-      "unidades_mtd": 9,
-      "ordenes_mtd": 7,
+      "unidades_mtd": 13,
+      "ordenes_mtd": 11,
       "precio_promedio": 6990.0,
       "comision_pct_promedio": 19.0,
-      "envio_promedio_por_unidad": 1409.4
+      "envio_promedio_por_unidad": 1420.9
     }
   }
 }
