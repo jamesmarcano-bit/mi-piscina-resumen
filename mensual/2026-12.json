@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-19T17:28:32.533383+00:00",
+  "actualizado": "2026-12-20T17:37:38.352687+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -385,17 +385,39 @@
       }
     },
     "2026-12-19": {
+      "unidades": 5,
+      "ingreso_bruto": 35226.0,
+      "comision_total": 6547.0,
+      "envio_total": 6587.0,
+      "productos": {
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 4,
+          "ingreso_bruto": 27960.0,
+          "comision_total": 5312.0,
+          "envio_total": 5787.6
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub 8 En 1 Usb Tipo C Adaptador Tarjeta Sd Memoria Puertos Audio Sd Tf Usb 3.0 Salida Tipo C Y Usb 3 Plateado",
+          "unidades": 1,
+          "ingreso_bruto": 7266.0,
+          "comision_total": 1235.0,
+          "envio_total": 799.4
+        }
+      }
+    },
+    "2026-12-20": {
       "unidades": 2,
       "ingreso_bruto": 13980.0,
       "comision_total": 2656.0,
-      "envio_total": 4188.8,
+      "envio_total": 5788.8,
       "productos": {
         "MLC2235492780": {
           "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
           "unidades": 2,
           "ingreso_bruto": 13980.0,
           "comision_total": 2656.0,
-          "envio_total": 4188.8
+          "envio_total": 5788.8
         }
       }
     }
