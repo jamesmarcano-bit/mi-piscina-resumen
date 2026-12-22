@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-21T21:28:49.391989+00:00",
+  "actualizado": "2026-12-22T19:49:47.182245+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -429,17 +429,39 @@
       }
     },
     "2026-12-21": {
-      "unidades": 10,
-      "ingreso_bruto": 69900.0,
-      "comision_total": 13280.0,
-      "envio_total": 21449.0,
+      "unidades": 12,
+      "ingreso_bruto": 83880.0,
+      "comision_total": 15936.0,
+      "envio_total": 23047.8,
       "productos": {
         "MLC2235492780": {
           "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
-          "unidades": 10,
-          "ingreso_bruto": 69900.0,
-          "comision_total": 13280.0,
-          "envio_total": 21449.0
+          "unidades": 12,
+          "ingreso_bruto": 83880.0,
+          "comision_total": 15936.0,
+          "envio_total": 23047.8
+        }
+      }
+    },
+    "2026-12-22": {
+      "unidades": 5,
+      "ingreso_bruto": 35226.0,
+      "comision_total": 6547.0,
+      "envio_total": 4949.0,
+      "productos": {
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 4,
+          "ingreso_bruto": 27960.0,
+          "comision_total": 5312.0,
+          "envio_total": 3197.6
+        },
+        "8IN1": {
+          "titulo_ejemplo": "Hub Usb 3.0 8 En 1 Derocha Plateado Adaptador Múltiple Plateado",
+          "unidades": 1,
+          "ingreso_bruto": 7266.0,
+          "comision_total": 1235.0,
+          "envio_total": 1751.4
         }
       }
     }
