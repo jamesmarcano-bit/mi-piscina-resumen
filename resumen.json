@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T19:49:45.625285+00:00",
+  "actualizado": "2026-12-23T19:29:00.796090+00:00",
   "productos": {
     "0039KTCMM": {
       "titulo_ejemplo": "Clarificante Para Piscinas Deja Tu Piscina Cristalina",
@@ -43,11 +43,11 @@
     },
     "MLC2235492780": {
       "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
-      "unidades_mtd": 57,
-      "ordenes_mtd": 54,
+      "unidades_mtd": 56,
+      "ordenes_mtd": 53,
       "precio_promedio": 6990.0,
       "comision_pct_promedio": 19.0,
-      "envio_promedio_por_unidad": 1460.9
+      "envio_promedio_por_unidad": 1466.5
     }
   }
 }
