@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-27T18:22:48.392573+00:00",
+  "actualizado": "2026-12-28T23:13:02.476667+00:00",
   "dias": {
     "2026-12-01": {
       "unidades": 8,
@@ -511,17 +511,32 @@
       }
     },
     "2026-12-27": {
-      "unidades": 20,
-      "ingreso_bruto": 118800.0,
-      "comision_total": 22580.0,
-      "envio_total": 32833.0,
+      "unidades": 47,
+      "ingreso_bruto": 279180.0,
+      "comision_total": 53063.0,
+      "envio_total": 77046.8,
       "productos": {
         "MLC2235492780": {
           "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
-          "unidades": 20,
-          "ingreso_bruto": 118800.0,
-          "comision_total": 22580.0,
-          "envio_total": 32833.0
+          "unidades": 47,
+          "ingreso_bruto": 279180.0,
+          "comision_total": 53063.0,
+          "envio_total": 77046.8
+        }
+      }
+    },
+    "2026-12-28": {
+      "unidades": 11,
+      "ingreso_bruto": 73540.0,
+      "comision_total": 13975.0,
+      "envio_total": 12484.9,
+      "productos": {
+        "MLC2235492780": {
+          "titulo_ejemplo": "Kit Medidor De Cloro Y Ph Para Piscina Tester Analizador",
+          "unidades": 11,
+          "ingreso_bruto": 73540.0,
+          "comision_total": 13975.0,
+          "envio_total": 12484.9
         }
       }
     }
